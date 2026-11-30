@@ -1013,8 +1013,21 @@ Essas TAGs deixam o html mais semântico, ou seja, mais organizado.
 ##### border-image-width:
             `--->> define a largura da borda com imagem.
 ##### border-image-repeat:
-            `--->> define como a imagem será repetida.          
+            `--->> define como a imagem será repetida.        
 
+### box-shadow: (sombra)
+            `--->> adiciona uma sombra ao redor de de um elemento, como um <div>, um botão, imagem ou caixa. Deve-se informar o valor do deslocamento horizontal da sombra, deslocamento vertical, nível de desfoque, tamanho (expansão) da sombra e por último a cor, respectivamente.
+                        Exp.:
+                            box-shadow: 5px 5px 10px 2px gray;
+                                          \   \   \   \    \____________> cor
+                                           \   \   \   \________________> tamanho
+                                            \   \   \___________________> blur
+                                             \   \______________________> vertical
+                                              \_________________________> horizontal
+    OBS.: você pode usar o "inset" antes das especificações para sinalizar que quer que a sombra fique para dentro do elemento.
+                        Exp.:
+                            box-shadow: inset 5px 5px 10px gray;
+                            
 ### box-sizing:
             `--->> define como o navegador calcula altura (HEIGHT) e largura (WIDHT) de um elemento. Ou seja, o tamanho que o elemento vai poder ocupar na página.
         - content-box;
@@ -1248,6 +1261,12 @@ Essas TAGs deixam o html mais semântico, ou seja, mais organizado.
                         object-position: 50% 30%;
                                     `--->> onde 50% será horizontalmente e 30% verticalmente.
 
+### opacity: (transparência)
+            `--->> controla a opacidade do elemento, ou seja, o quanto ele é transparente ou não. É utilizados valores entre "0;" para totalmente transparente e "1;" para totalmente visível.
+                        Exp.:
+                            opacity: 0.8;
+                                        \____> indica que será 80% visível.
+
 ### overflow:
             `--->> controla o que acontece quando o conteúdo de um elemento é maior que o espaço disponível dentro dele.
         - visible;
@@ -1340,7 +1359,7 @@ Essas TAGs deixam o html mais semântico, ou seja, mais organizado.
 ### text-indent:
             `--->> usado para definir um recuo na primeira linha de um texto, ou seja, criar aquele espaço na primeira linha de um parágrafo, como nos livros.
 
-### text-shadow:
+### text-shadow: (sombra para texto)
             `--->> adiciona uma sobra ao texto, criando efeito de profundidade, destaque ou brilho. Você pode informar paramentros diferente para o deslocamento horizontal para a direita, para o deslocamento vertical para baixo, grau de desfoque e cor da sombra, respectivamente.
                         Exp.:
                             text-shadow: 2px 3px 5px black;
@@ -1364,11 +1383,6 @@ Essas TAGs deixam o html mais semântico, ou seja, mais organizado.
 
 
 --------------------------------------------------------------------------------------------------------
-       
-### text-shadow 
-            `--->> aplica sombra no texto
-        Exp.:
-            text-shadow: 2px 2px 2px;
 
 ### vertical-align:
             `--->> faz o alinhamento vertical do texto.
