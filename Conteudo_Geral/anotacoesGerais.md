@@ -1182,6 +1182,27 @@ Essas TAGs deixam o html mais semântico, ou seja, mais organizado.
         - space-evenly;
                 `--->> os espaços entre os elementos e nas duas extremidades são iguais.
 
+### line-height: (epsçamento entre linhas do texto)
+            `--->> controla a altura da linha do texto, ou seja, o espaçamento vertical entre uma linha e outra.
+                        Exp.:
+                            p{
+                                line-height: 1.5;
+                            }
+                                            \_______________> isso faz com que a linha seja 1,5 vez o   tamanho da fonte, que geralmente é a melhor escolha para textos comuns, pois facilita a leitura.
+    OBS.: as principais escolhas de valores que você também pode usar são:
+        - px (pixel)
+                Exp.:
+                    line-height: 20px;
+        - números de vezes em relação ao tamanho da fonte
+                Exp.:
+                    line-height: 1.3;
+        - % (porcentagem)
+                Exp.:
+                    line-height: 150%;
+        - normal (padrão)
+                Exp.:
+                    line-height: normal;
+
 ### list-style: (personalização de listas)
             `--->> serve para trabalhar os marcadores de um lista, ordenada ou não ordenada. Permite controlar o tipo de marcador, sua posição e até utilizar uma imagem como marcador.
                     Exp.:
@@ -1414,6 +1435,8 @@ Essas TAGs deixam o html mais semântico, ou seja, mais organizado.
                 Exp.:
                     transition: background-color 1s;
                             `--->> sinaliza que quando houver uma mudança na cor do fundo, essa transição levará 1 segundo para acontecer.
+
+-webkit-transform: scale();
 
 # *JAVASCRIPT*
 

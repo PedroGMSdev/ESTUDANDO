@@ -30,4 +30,5 @@ Aula 26 - Concluída
 Aula 27 - Concluída
 Aula 28 - Concluída
 Aula 29 - Concluída
-Aula 30 - 
+Aula 30 - Concluída
+Aula 31 - 
