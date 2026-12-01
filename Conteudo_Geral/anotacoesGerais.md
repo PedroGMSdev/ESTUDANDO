@@ -276,22 +276,70 @@ Essas TAGs deixam o html mais semântico, ou seja, mais organizado.
 
 ## -------------------------------------------- TAGS DE MULTIMÍDIA -------------------------------------------- 
 
+### <audio></audio>
+            `--->> adiciona ou reproduz arquivos de áudio diretamente em uma página web, como músicas, podcast, efeitos sonoros e gravações. Ela permite incorporar um reprodutor de áudio no seu site sem precisar utilizar JavasScript ou plugins externos.
+                    Exp.:
+                        <audio controls>
+                            <source src="musica.mp3" type="audio/mpeg">
+                        </audio>
+    OBS.: o "controls" é um atributo da TAG <audio>, como:
+        - src
+                `--->> define o caminho ou endereço do arquivo de áudio, podendo ser um arquivo interno (dentro da pasta do projeto) ou uma URL externa.
+                            Exp.:
+                                <audio src=" ">
+        - controls
+                `--->> adiciona os controles de reprodução, como:
+                    - ícone de reproduzir e pausar
+                    - controle de volume
+                    - barra de progresso
+                    - duração do áudio
+                            Exp.:
+                                <audio controls>  </audio>
+        - autoplay
+                `--->> tenta reproduzir automaticamente.
+                            Exp.:
+                                <audio autoplay>  </audio>
+        - loop
+                `--->> reproduz continuamente.
+                            Exp.:
+                                <audio loop>  </audio>
+        - muted
+                `--->> inicia sem som.
+                            Exp.:
+                                <audio muted>  </audio>
+        - preload
+                `--->> define quanto do áudio será carregado antecipadamente, antes do usuário clicar para reproduzir. Muito útil para controlar o consumo de internet, melhorar o desempenho da página e proporcionar uma experiência melhor ao usuário.
+                Ele possui três valores principais:
+                    - none
+                            `--->> indica ao navegador que ele não deve carregar o áudio antecipadamente. Bem útil para quando o site tem muitos áudios e o usuário provavelmente não terá interesse de ouvir todos.
+                                    Exp.:
+                                        <audio preload="none">  </audio>
+                    - metadata
+                            `--->> indica que o navegador deve carregar apenas os metadados do áudio, sem precisar baixar antecipadamente o arquivo inteiro. Os metadados podem incluir duração do áudio, informações sobre as faixas e informações necessárias para identificar e preparar a mídia. Ótimo para saber quantos minutos tem um áudio sem precisar baixar o arquivo para descobrir.
+                                    Exp.:
+                                        <audio preload="metadado">  </audio>
+                    - auto
+                            `--->> indica que o navegador pode baixar o arquivo inteiro antecipadamente, mesmo que o usuário ainda não tenha clicado no play. Muito usado quando se tem certeza que aquele áudio será executado durante a visita.
+                                    Exp.:
+                                        <audio preload="none">  </audio>
+        OBS.: o atributo "autoplay" tem prioridade sobre o "preload".
+
 ### <img src=" ">
             `--->> adiciona uma imagem. Entre " " será descrito a localização da imagem.
     OBS.: Essa TAG não possui fechamento.
-        Exp.:
-            <img src="pasta/imagem.png">
+                    Exp.:
+                        <img src="pasta/imagem.png">
     OBS.: essa TAG serve para quando a imagem está salva na pasta do projeto, onde entre " " será colocado o percurso nas pastas que o site terá que percorrer para encontrar a imagem. Não esquecer de colocar a descrição do tipo de arquivo da imagem também. Caso a imagem seja tirada direto da internet, colocar entre " " link de endereço completo, copiando com um click com o botão direito do mouse e selecionando a opção "Copiar endereço da imagem".
-        Exp.:
-            <img src="https://example.com/imagem.png">
+                    Exp.:
+                        <img src="https://example.com/imagem.png">
 
 ### <figcaption></figcaption>
             `--->> pode ser usada dentro de <figure> fornecendo uma legenda para a imagem.
-        Exp.:
-            <figure>
-                <img src="grafico.png" alt="Gráfico de vendas">
-                <figcaption>Vendas ao longo de 2025</figcaption>
-            </figure>
+                    Exp.:
+                        <figure>
+                            <img src="grafico.png" alt="Gráfico de vendas">
+                            <figcaption>Vendas ao longo de 2025</figcaption>
+                        </figure>
 
 ## -------------------------------------------- TAGS DE TABELA -------------------------------------------- 
 
@@ -304,31 +352,31 @@ Essas TAGs deixam o html mais semântico, ou seja, mais organizado.
 ### <td></td>
             `--->> sinaliza uma coluna da tabela, também conhecida por CÉLULA, ou seja, em quantas partes a linha da tabela é dividida. Ou table data.
     OBS.: utilizando a opção ROWSPAN na TAG de abertura de TD e especificando quantos espaços ele pegará verticalmente na tabela, você espande a quantidade de células que será ligadas a ele.
-        Exp.:
-            <td rowspan="2">Carro</td>
-                      --------------------------          
-                      |          -> Popular    |          ----------------------
-                      |         /              |          |       | Popular    |
-                      | Carro -                |          | Carro |------------|
-                      |         \              |          |       | Utilitário |
-                      |          -> Utilitário |          ----------------------
-                      --------------------------   
+                    Exp.:
+                        <td rowspan="2">Carro</td>
+                                --------------------------          
+                                |          -> Popular    |          ----------------------
+                                |         /              |          |       | Popular    |
+                                | Carro -                |          | Carro |------------|
+                                |         \              |          |       | Utilitário |
+                                |          -> Utilitário |          ----------------------
+                                --------------------------   
     OBS.: utilizando a opção COLSPAN na TAG de abertuda de TD e especificando quantos espaços ele pegará horizontalmente na tabela, tomando o lugar das células.   
-        Exp.:
-            <td colspan="2"></td>
-                    ---------------------------
-                    |       Duas Rodas       |
-                    --------------------------
-                    | Bicicleta |   Monark   |
-                    --------------------------
-                    |   Moto    |   Honda    |
-                    --------------------------
-                    |       Quatro Rodas     |
-                    --------------------------
-                    |   Carro   | Chevrolet  |
-                    --------------------------                    
-                    | Caminhão  |  Mercedes  |
-                    --------------------------
+                    Exp.:
+                        <td colspan="2"></td>
+                                ---------------------------
+                                |       Duas Rodas       |
+                                --------------------------
+                                | Bicicleta |   Monark   |
+                                --------------------------
+                                |   Moto    |   Honda    |
+                                --------------------------
+                                |       Quatro Rodas     |
+                                --------------------------
+                                |   Carro   | Chevrolet  |
+                                --------------------------                    
+                                | Caminhão  |  Mercedes  |
+                                --------------------------
 
 
 ## -------------------------------------------- TAGS DE LISTAS -------------------------------------------- 
