@@ -246,6 +246,12 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
 
 ### value=" "
 
+## -------------------------------------------- TAGS DE FORMULÁRIOS --------------------------------------------
+Essas TAGs criam áreas onde o usuário pode inserir informações, selecionar opções e enviar dados para um sistema.
+
+### <form></form>
+            `--->> cria uma "caixa" para agrupar os campos que fazem parte de um formulário.
+
 ## -------------------------------------------- TAGS SEMANTICAS -------------------------------------------- 
 Essas TAGs deixam o html mais semântico, ou seja, mais organizado.
 
