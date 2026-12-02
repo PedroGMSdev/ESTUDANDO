@@ -282,7 +282,7 @@ Essas TAGs deixam o html mais semântico, ou seja, mais organizado.
                         <audio controls>
                             <source src="musica.mp3" type="audio/mpeg">
                         </audio>
-    OBS.: o "controls" é um atributo da TAG <audio>, como:
+    OBS.: o "controls" é um atributo da TAG <audio>, colocados dentro da TAG de abertura, como:
         - src
                 `--->> define o caminho ou endereço do arquivo de áudio, podendo ser um arquivo interno (dentro da pasta do projeto) ou uma URL externa.
                             Exp.:
@@ -340,6 +340,44 @@ Essas TAGs deixam o html mais semântico, ou seja, mais organizado.
                             <img src="grafico.png" alt="Gráfico de vendas">
                             <figcaption>Vendas ao longo de 2025</figcaption>
                         </figure>
+
+### <video></video>
+            `--->> insere e reproduz vídeos diretamente em uma página web, sem precisar de plugins externos.
+                    Exp.:
+                        <video src="video.mp4" controls width="500">
+                            Seu navegador não suporta vídeos.
+                        </video>
+        OBS.: o "controls" é um atributo da TAG <video>, colocados dentro da TAG de abertura, como:
+        - src
+                `--->> define o caminho ou endereço do arquivo de vídeo, podendo ser um arquivo interno (dentro da pasta do projeto) ou uma URL externa.
+                            Exp.:
+                                <video src=" ">
+        - controls
+                `--->> adiciona os controles de reprodução, como:
+                    - ícone de reproduzir e pausar
+                    - controle de volume
+                    - barra de progresso
+                    - duração do vídeo
+                            Exp.:
+                                <video controls>
+        - autoplay
+                `--->> tenta reproduzir automaticamente.
+                            Exp.:
+                                <video autoplay>
+        - loop
+                `--->> reproduz continuamente.
+                            Exp.:
+                                <video loop>
+        - muted
+                `--->> inicia sem som.
+                            Exp.:
+                                <video muted>
+        - poster
+                `--->> define uma imagem de capa antes da reprodução.
+        - width
+                `--->> define a largura do vídeo.
+        - height
+                `--->> define a altura do vídeo.
 
 ## -------------------------------------------- TAGS DE TABELA -------------------------------------------- 
 
