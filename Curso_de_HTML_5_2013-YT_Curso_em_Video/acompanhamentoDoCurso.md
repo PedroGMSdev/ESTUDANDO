@@ -33,4 +33,5 @@ Aula 29 - Concluída
 Aula 30 - Concluída
 Aula 31 - Concluída
 Aula 32 - Concluída
-Aula 33 - 
+Aula 33 - Concluída
+Aula 34 - 

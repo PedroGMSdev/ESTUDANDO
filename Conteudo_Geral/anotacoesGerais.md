@@ -181,6 +181,9 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
 ### class=" "
         `--->> cria uma identificação para o local indicado, chamado CLASSE.
 
+### checked
+        `---> geralmente usado em input do tipo "checkbox" ou "radio", é colocado na opção que deseja que venha marcado por sugestão inicial, padrão ou opção comumente mais marcada, mas que não impede o usuário de fazer outra escolha de marcação.
+
 ### id=" "
         `--->> cria uma identificação ÚNICA para o local indicado, chamado ID.
 
@@ -194,12 +197,30 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
                 <label for="email"> E-mail </label>
                 <input id="email" type="email">
 
+### maxlength=" " (máximo de caracteres aceitos)
+        `--->> geralmente usado em <textarea> ou <input>, estipula a quantidade máxima de caracteres aceitos naquele input, impossibilitando digitar mais números.
+                    Exp.:
+                        <input type="password" maxlength="10">
+                                    `--->> indica que a senha não poderá receber mais que 10 caracteres.
+
 ### method=" "
+
+### min=" "
+        `--->> mínimo valor que precisará informar.
+
+### max=" "
+        `--->> máximo valor que precisará informar.
 
 ### name=" "
 
 ### placeholder=" "
         `--->> geralmente usado em <textarea> ou <input>, ele mostra um texto de dica dentro do campo, antes do usuário digitar algo. Quando o usuário começa a digitar, este texto some. Serve para dar uma sugestão rápida do que deve ser escrito naquele local.
+
+### size=" " (máximo de caracteres vivíveis)
+        `--->> geralmente usado em <textarea> ou <input>, estipula um tamanho para a caixa onde será digitado as informações, que ficará a mostra, não impossibilitando digitar mais que o indicado.
+                    Exp.:
+                        <input type="text" size="20">
+                                    `--->> indica que receberá um nome e o máximo de caracteres que aparecerá por vez é 20.
 
 ### type=" "
         `--->> mais usado em input, define o tipo/comportamento de um elemento, ou seja, identifica que tipo de informação será informada naquele local, podendo ser:
@@ -286,6 +307,7 @@ Essas TAGs criam áreas onde o usuário pode inserir informações, selecionar o
             `--->> usado para receber informações digitadas ou selecionadas pelo usuário numa página. A TAG <input> não possui uma TAG de fechamento, com seus atributos sendo informados na TAG de abertura.
                         Exp.:
                             <input type="text" placeholder="Digite seu nome">
+    OBS.: é aconselhado que toda caixa de <input> tenha os atributos type=" ", name=" " e id=" ".
 
 ## -------------------------------------------- TAGS SEMANTICAS -------------------------------------------- 
 Essas TAGs deixam o html mais semântico, ou seja, mais organizado.
