@@ -205,6 +205,10 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
         `--->> mais usado em input, define o tipo/comportamento de um elemento, ou seja, identifica que tipo de informação será informada naquele local, podendo ser:
             - text:
                 `--->> texto.
+            - number:
+                `--->> números.
+            - date:
+                `--->> datas.
             - email:
                 `--->> entende que aquilo é um e-mail, e pode até validar automaticamente.
             - password:
@@ -212,7 +216,7 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
             - button:
                 `--->> botão.
             - submit:
-                `--->> aquele local servirá para envio de formulários Quando o usuário clica no botão, o formulário é enviado e os dados vão para o ACTION do <form>. O navegador pega os inputs, coleta os valores e envia para o backend.
+                `--->> aquele local servirá para envio de formulários. Quando o usuário clica no botão, o formulário é enviado e os dados vão para o ACTION do <form>. O navegador pega os inputs, coleta os valores e envia para o backend.
                     Exp.:
                         <form action="/login" method="POST">
                             <input type="email" name="email">
@@ -223,6 +227,8 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
                             `
                               `--->> informa que ao clicar o e-mail e a senha serão enviados para "/login" usando POST.
                 DICA: hoje em dia, em projetos modernos, geralmente é usado <button type="submit"> porque é mais flexível que <input type="submit">.
+            - file:
+                `--->> aquele local servirá para envio de arquivos. Quando o usuário clica no botão, o arquivo é enviado e os dados vão para o ACTION do <form>. O navegador pega os inputs, coleta os valores e envia para o backend.
             - checkbox:
                 `--->> é utilizado quando o usuário pode marcar várias opções ao mesmo tempo. Muito usado em "Aceitar Termos", selecionar interesses, filtros, multiplas escolhas...
                     Exp.:
@@ -253,7 +259,7 @@ Essas TAGs criam áreas onde o usuário pode inserir informações, selecionar o
             `--->> cria uma "caixa" para agrupar os campos que fazem parte de um formulário.
 
 ### <fieldset></fieldset>
-            `--->> cria um "grupo" que junta os elementos de uma mesma espécie, em um formulário.
+            `--->> cria um "grupo" que junta os elementos de uma mesma espécie, em um formulário. Visualmente, o "<fieldset>" cria uma borda que engloba todo o grupo, mas pode ser trabalhada depois.
                         Exp.:
                             <form>
                                 <fieldset>
@@ -265,7 +271,7 @@ Essas TAGs criam áreas onde o usuário pode inserir informações, selecionar o
                             </form>
 
 ### <legend></legend>
-            `--->> define um título ou legenda para o grupo, ou seja, sinaliza o elemento que indicará a principal finalidade daquele local.
+            `--->> define um título ou legenda para o grupo, ou seja, sinaliza o elemento que indicará a principal finalidade daquele local. Quando você sinaliza o que parte será o "<legend>", essa parte ficará evidenciada "em cima" da linha do "<fieldset>".
                         Exp.:
                             <form>
                                 <fieldset>
@@ -275,6 +281,11 @@ Essas TAGs criam áreas onde o usuário pode inserir informações, selecionar o
                                         Sexo:
                                 </fieldset>
                             </form>
+
+### <input>
+            `--->> usado para receber informações digitadas ou selecionadas pelo usuário numa página. A TAG <input> não possui uma TAG de fechamento, com seus atributos sendo informados na TAG de abertura.
+                        Exp.:
+                            <input type="text" placeholder="Digite seu nome">
 
 ## -------------------------------------------- TAGS SEMANTICAS -------------------------------------------- 
 Essas TAGs deixam o html mais semântico, ou seja, mais organizado.
