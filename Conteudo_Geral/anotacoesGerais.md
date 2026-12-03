@@ -252,6 +252,30 @@ Essas TAGs criam áreas onde o usuário pode inserir informações, selecionar o
 ### <form></form>
             `--->> cria uma "caixa" para agrupar os campos que fazem parte de um formulário.
 
+### <fieldset></fieldset>
+            `--->> cria um "grupo" que junta os elementos de uma mesma espécie, em um formulário.
+                        Exp.:
+                            <form>
+                                <fieldset>
+                                    Dados Pessoais
+                                        Nome:
+                                        Idade:
+                                        Sexo:
+                                </fieldset>
+                            </form>
+
+### <legend></legend>
+            `--->> define um título ou legenda para o grupo, ou seja, sinaliza o elemento que indicará a principal finalidade daquele local.
+                        Exp.:
+                            <form>
+                                <fieldset>
+                                    <legend>Dados Pessoais</legend>
+                                        Nome:
+                                        Idade:
+                                        Sexo:
+                                </fieldset>
+                            </form>
+
 ## -------------------------------------------- TAGS SEMANTICAS -------------------------------------------- 
 Essas TAGs deixam o html mais semântico, ou seja, mais organizado.
 
