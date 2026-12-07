@@ -204,6 +204,19 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
                                     `--->> indica que a senha não poderá receber mais que 10 caracteres.
 
 ### method=" "
+        `--->> define qual método será utilizado para enviar os dados de um formulário para o servidor. Usado dentro da TAG <form>, os dois tipos são:
+            - GET
+                `--->> envia os dados pela URL, onde os dados ficam visíveis na barra de endereço. É o metodo mais veloz, porém, menos seguro, pois os dados ficam expostos.
+                        Exp.:
+                            <form method="GET">
+                                Exemplo de Site: Google
+                DICA: para campos simples, como simples buscar, utilizar o "GET".
+            - POST
+                `--->> envia os dados no corpo da requisição, sem colocá-lo diretamente na URL. É o metodo um pouco mais lento, porém, mais seguro, pois os dados não ficam expostos.
+                        Exp.:
+                            <form method="POST">
+            DICA: para formulários mais complexos, e que pedem informações como senhas ou números de cartões de créditos, utilizar o "POST".
+        OBS.: o "mais seguro" do POST quer dizer apenas que ele é mais seguro que o "GET", mas não que ele seja totalmente seguro, pois não inclui requisitos importantes, como criptografia, precisando de protocolos de segurança mais poderosos.
 
 ### min=" "
         `--->> mínimo valor que precisará informar.
