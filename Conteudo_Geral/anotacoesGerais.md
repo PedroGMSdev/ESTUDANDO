@@ -182,7 +182,7 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
         `--->> cria uma identificação para o local indicado, chamado CLASSE.
 
 ### checked
-        `---> geralmente usado em input do tipo "checkbox" ou "radio", é colocado na opção que deseja que venha marcado por sugestão inicial, padrão ou opção comumente mais marcada, mas que não impede o usuário de fazer outra escolha de marcação.
+        `---> geralmente usado em <input> do tipo "checkbox" ou "radio", é colocado na opção que deseja que venha marcado por sugestão inicial, padrão ou opção comumente mais marcada, mas que não impede o usuário de fazer outra escolha de marcação.
 
 ### id=" "
         `--->> cria uma identificação ÚNICA para o local indicado, chamado ID.
@@ -228,6 +228,11 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
 
 ### placeholder=" "
         `--->> geralmente usado em <textarea> ou <input>, ele mostra um texto de dica dentro do campo, antes do usuário digitar algo. Quando o usuário começa a digitar, este texto some. Serve para dar uma sugestão rápida do que deve ser escrito naquele local.
+
+### selected
+        `--->> geralmente usado em uma opção de <select>, é colocado na <option> que deseja que venha selecionado por sugestão inicial, padrão ou opção comumente mais escolhida, mas que não impede o usuário de fazer outra escolha de marcação.
+                    Exp.:
+                        <option selected>
 
 ### size=" " (máximo de caracteres vivíveis)
         `--->> geralmente usado em <textarea> ou <input>, estipula um tamanho para a caixa onde será digitado as informações, que ficará a mostra, não impossibilitando digitar mais que o indicado.
@@ -285,6 +290,15 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
 ### OBS.: informar o TYPE é importante pois muda o comportamento, validação, teclado no celular e acessibilidade. Por exemplo, no celular, informar TYPE como EMAIL já faz o teclado abrir com @, para facilitar.
 
 ### value=" "
+        `--->> define o valor de um campo ou variável como uma string, a partir do valor informado entre aspas (ou não informado, caso não haja valor dentro de value=" ", atribuindo uma string vazia). Esse valor é atribuido inicialmente, mas pode ser mudado depois.
+                    Exp.:
+                        value=" "
+                                `--->> inicia com o valor vazio.
+                        value="Olá"
+                                `--->> inicia com o valor Olá.
+                        value="10"
+                                `--->> inicia com o valor 10.
+    OBS.: o "placeholder" tem uma finalidade parecida, mas ao clicar e começar a digitar o texto some, já no "value" o valor inicia lá e só será mudado se for apagado.
 
 ## -------------------------------------------- TAGS DE FORMULÁRIOS --------------------------------------------
 Essas TAGs criam áreas onde o usuário pode inserir informações, selecionar opções e enviar dados para um sistema.
