@@ -167,35 +167,46 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
 ## ATRIBUTOS
         `--->> informação extra que você coloca dentro da TAG para configurar ou modificar o comportamento dela.
 
-### action=" "
-        `--->> usado principalmente na TAG <form>, define para onde os dados do formulário serão enviados, que é o local informado entre " ".
-            Exp.:
-                <form action="/login">
-                    `--->> informa que esse formulário vai pegar os dados (action) e enviará para "/login".
-
-### alt=" "
-        `--->> usado dentro da TAG <img>, descreve a imagem em formato de texto. Muito importante para acessibilidade e para situações não consegue ser carregada.
-            Exp.:
-                <img alt="Duas mão dadas">
-
 ### class=" "
         `--->> cria uma identificação para o local indicado, chamado CLASSE.
-
-### checked
-        `---> geralmente usado em <input> do tipo "checkbox" ou "radio", é colocado na opção que deseja que venha marcado por sugestão inicial, padrão ou opção comumente mais marcada, mas que não impede o usuário de fazer outra escolha de marcação.
 
 ### id=" "
         `--->> cria uma identificação ÚNICA para o local indicado, chamado ID.
 
 ### OBS.: uma CLASSE pode ser repetida em vários elementos, mas um ID é único, não podendo ser atribuído à outro elemento.
 
+### action=" "
+        `--->> usado principalmente na TAG <form>, define para onde os dados do formulário serão enviados, que é o local informado entre " ".
+                    Exp.:
+                        <form action="/login">
+                            `--->> informa que esse formulário vai pegar os dados (action) e enviará para "/login".
+
+### alt=" "
+        `--->> usado dentro da TAG <img>, descreve a imagem em formato de texto. Muito importante para acessibilidade e para situações não consegue ser carregada.
+                    Exp.:
+                        <img alt="Duas mão dadas">
+
+### checked
+        `--->> geralmente usado em <input> do tipo "checkbox" ou "radio", é colocado na opção que deseja que venha marcado por sugestão inicial, padrão ou opção comumente mais marcada, mas que não impede o usuário de fazer outra escolha de marcação.
+
+### cols=" "
+        `--->> defina a largura aproximada do campo de texto do formulário, considerando a quantidade de caracteres por linha.
+                    Exp.:
+                        <textarea cols="40"></textarea>
+                                    `--->> sinaliza espaço de 40 caracteres amostra por linha.
+
+### disabled
+        `--->> desabilita o campo para que o usuário não interaja com ele. Muito usado quando não há opção do usuário mudá-lo, ou caso precise preencher algum outro campo para habilitá-lo. O "disabled" não oculta o local, só "bloqueia" modificações. Ele geralmente não permite que o usuário selecione e copie o texto.
+
 ### for=" "
         `--->> geralmente usado em IMPUT, ele conecta a LABEL ao INPUT, para quando o usuário clicar no texto "E-mail" o INPUT receber foco automaticamente, melhorando a acessibilidade, facilitando a navegação, aumentando a área clicável e ajuda leitores de tela.
-
     OBS.: o FOR deve ser igual ao ID do input.
-            Exp.:
-                <label for="email"> E-mail </label>
-                <input id="email" type="email">
+                    Exp.:
+                        <label for="email"> E-mail </label>
+                        <input id="email" type="email">
+                
+### list=" "
+        `--->> serve para vincular um campo de entrada <input> a um <datalist>. O valor dentro das aspas deve ser igual ao "id" do "<datalist>".
 
 ### maxlength=" " (máximo de caracteres aceitos)
         `--->> geralmente usado em <textarea> ou <input>, estipula a quantidade máxima de caracteres aceitos naquele input, impossibilitando digitar mais números.
@@ -225,9 +236,34 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
         `--->> máximo valor que precisará informar.
 
 ### name=" "
+        `--->> indentifica o campo quando os dados de um formulário são enviados, definindo o nome da informação que será enviada ao servidor.
+                    Exp.:
+                        <input type="text" name="nome">
+                                        `--->> quando escrever "João" será enviado para o servidor "nome=João".
+
+### onChange=" "
+        `--->> define o que acontece quando o usuário altera o valor de um componente, permitindo detectar quando o usuário faz uma escolha ou modifica alguma informação.
 
 ### placeholder=" "
         `--->> geralmente usado em <textarea> ou <input>, ele mostra um texto de dica dentro do campo, antes do usuário digitar algo. Quando o usuário começa a digitar, este texto some. Serve para dar uma sugestão rápida do que deve ser escrito naquele local.
+
+### readonly
+        `--->> impede que o usuário modifique o conteúdo do campo de texto, mas permite que ele visualize, e até selecione e copie o texto.
+                    Exp.:
+                        <textarea readonly>
+                            Este texto não pode ser alterado.
+                        </textarea>
+
+### required
+        `--->> torna o preenchimento desse campo obrigatório antes do envio do formulário.
+                    Exp.:
+                        <textarea required></textarea>
+
+### rows=" "
+        `--->> defina a quantidade de linhas visíveis inicialmente dentro do campo de texto.
+                    Exp.:
+                        <textarea rows="5"></textarea>
+                                    `--->> sinaliza espaço de 5 linhas amostra.
 
 ### selected
         `--->> geralmente usado em uma opção de <select>, é colocado na <option> que deseja que venha selecionado por sugestão inicial, padrão ou opção comumente mais escolhida, mas que não impede o usuário de fazer outra escolha de marcação.
@@ -240,21 +276,27 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
                         <input type="text" size="20">
                                     `--->> indica que receberá um nome e o máximo de caracteres que aparecerá por vez é 20.
 
+### step=" "
+        `--->> define um intervalo entre valores permitidos em um campo numérico em um <input> de type "number" ou "range", permitindo que o usuário insira apenas valores que avancem de acordo com o número informado. Por boa prática, deve-se informar um valor mínimo e um valor máximo.
+                    Exp.:
+                        <input type="range" min="0" max="10" step="2">
+                                                `--->> permite que deslize de 2 em 2 valores.
+
 ### type=" "
         `--->> mais usado em input, define o tipo/comportamento de um elemento, ou seja, identifica que tipo de informação será informada naquele local, podendo ser:
-            - text:
+            - text
                 `--->> texto.
-            - number:
+            - number
                 `--->> números.
-            - date:
+            - date
                 `--->> datas.
-            - email:
+            - email
                 `--->> entende que aquilo é um e-mail, e pode até validar automaticamente.
-            - password:
+            - password
                 `--->> sinaliza que será um local de informar senha, e esconde os caracteres.
-            - button:
+            - button
                 `--->> botão.
-            - submit:
+            - submit
                 `--->> aquele local servirá para envio de formulários. Quando o usuário clica no botão, o formulário é enviado e os dados vão para o ACTION do <form>. O navegador pega os inputs, coleta os valores e envia para o backend.
                     Exp.:
                         <form action="/login" method="POST">
@@ -266,15 +308,15 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
                             `
                               `--->> informa que ao clicar o e-mail e a senha serão enviados para "/login" usando POST.
                 DICA: hoje em dia, em projetos modernos, geralmente é usado <button type="submit"> porque é mais flexível que <input type="submit">.
-            - file:
+            - file
                 `--->> aquele local servirá para envio de arquivos. Quando o usuário clica no botão, o arquivo é enviado e os dados vão para o ACTION do <form>. O navegador pega os inputs, coleta os valores e envia para o backend.
-            - checkbox:
+            - checkbox
                 `--->> é utilizado quando o usuário pode marcar várias opções ao mesmo tempo. Muito usado em "Aceitar Termos", selecionar interesses, filtros, multiplas escolhas...
                     Exp.:
                         <input type="checkbox"> Músicas
                         <input type="checkbox"> Filmes
                         <input type="checkbox"> Jogos
-            - radio:
+            - radio
                 `--->> diferente do CHECKBOX, o usuário só pode escolher UMA das opções.
                     Exp.:
                         <input type="radio" name="pagamento">
@@ -286,6 +328,8 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
                                 `
                                   `--->> OU escolhe pix OU cartão OU boleto, nunca vários ao mesmo tempo.
                 DICA: o segredo do RADIO é o atributo NAME. Se o NAME for o mesmo (Exp.: name="pagamento") para todos o navegador entende que eles competem entre si.
+            - range
+                `--->> cria um controle deslizante (slider) que permite ao usuário selecionar um valor dentro de um intervalo.
 
 ### OBS.: informar o TYPE é importante pois muda o comportamento, validação, teclado no celular e acessibilidade. Por exemplo, no celular, informar TYPE como EMAIL já faz o teclado abrir com @, para facilitar.
 
@@ -302,6 +346,18 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
 
 ## -------------------------------------------- TAGS DE FORMULÁRIOS --------------------------------------------
 Essas TAGs criam áreas onde o usuário pode inserir informações, selecionar opções e enviar dados para um sistema.
+
+### <datalist></datalist>
+            `--->> cria uma lista de sugestões para um campo <input>, colocando <option> dentro. Ele funciona como um autocomplete nativo do navegador, onde o usuário pode escrever livremente ou escolher uma das sugestões disponíveis.
+                        Exp.:
+                        <label for="cidade">Cidade:</label>
+                        <input list="cidades" id="cidade" name="cidade">
+                        <datalist id="cidades">
+                            <option value="Fortaleza">
+                            <option value="São Paulo">
+                            <option value="Rio de Janeiro">
+                            <option value="Salvador">
+                        </datalist>
 
 ### <form></form>
             `--->> cria uma "caixa" para agrupar os campos que fazem parte de um formulário.
@@ -335,6 +391,31 @@ Essas TAGs criam áreas onde o usuário pode inserir informações, selecionar o
                         Exp.:
                             <input type="text" placeholder="Digite seu nome">
     OBS.: é aconselhado que toda caixa de <input> tenha os atributos type=" ", name=" " e id=" ".
+
+### <select></select>
+            `--->> cria uma lista de opções, permitindo que o usuário escolha entre essas.
+
+### <option></option>
+            `--->> define as opções disponíveis dentro de uma lista de seleção (<select>).
+
+### <optgroup></optgroup>
+            `--->> agrupa opções relacionadas dentro de um <select>, permitindo organizar as opções em categorias, facilitando a escolha do usuário.
+                        Exp.:
+                            <label>Escolha um veículo:</label>
+                                <select>
+                                    <optgroup label="Carros">
+                                        <option value="fiat">Fiat</option>
+                                        <option value="ford">Ford</option>
+                                    </optgroup>
+
+                                    <optgroup label="Motos">
+                                        <option value="honda">Honda</option>
+                                        <option value="yamaha">Yamaha</option>
+                                    </optgroup>
+                                </select>
+
+### <textarea></textarea>
+            `--->> cria um campo de texto com múltiplas linhas, permitindo que o usuário digite textos maiores, como comentários, mensagens ou descrições.
 
 ## -------------------------------------------- TAGS SEMANTICAS -------------------------------------------- 
 Essas TAGs deixam o html mais semântico, ou seja, mais organizado.
