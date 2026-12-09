@@ -35,4 +35,7 @@ Aula 31 - Concluída
 Aula 32 - Concluída
 Aula 33 - Concluída
 Aula 34 - Concluída
-Aula 35 - 
+Aula 35 - Concluída (Hospedagem)
+Aula 36 - Concluída
+
+**CURSO 1 DE HTML5 DO CURSO EM VÍDEO CONCLUÍDO**

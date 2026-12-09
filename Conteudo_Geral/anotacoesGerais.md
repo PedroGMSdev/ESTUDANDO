@@ -165,7 +165,7 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
 
 
 ## ATRIBUTOS
-        `--->> informação extra que você coloca dentro da TAG para configurar ou modificar o comportamento dela.
+        `--->> informação extra que você coloca dentro da TAG para configurar ou modificar o comportamento ou característica dela.
 
 ### class=" "
         `--->> cria uma identificação para o local indicado, chamado CLASSE.
@@ -240,9 +240,6 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
                     Exp.:
                         <input type="text" name="nome">
                                         `--->> quando escrever "João" será enviado para o servidor "nome=João".
-
-### onChange=" "
-        `--->> define o que acontece quando o usuário altera o valor de um componente, permitindo detectar quando o usuário faz uma escolha ou modifica alguma informação.
 
 ### placeholder=" "
         `--->> geralmente usado em <textarea> ou <input>, ele mostra um texto de dica dentro do campo, antes do usuário digitar algo. Quando o usuário começa a digitar, este texto some. Serve para dar uma sugestão rápida do que deve ser escrito naquele local.
@@ -330,6 +327,13 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
                 DICA: o segredo do RADIO é o atributo NAME. Se o NAME for o mesmo (Exp.: name="pagamento") para todos o navegador entende que eles competem entre si.
             - range
                 `--->> cria um controle deslizante (slider) que permite ao usuário selecionar um valor dentro de um intervalo.
+            - color
+                `--->>  cria uma caixa seletora de cores que permite selecionar uma cor desejada.
+            OBS.: você pode escolher a sugestão de cor inicial usando o value=" " e informando o valor hexadecimal da cor.
+                            Exp.:
+                                <input type="color" value="#ff0000">
+                                                `--->> inicia com a cor vermelha.
+            ATENÇÃO: colocar o nome, no type="color" não resolve, tem que ser FORMATO HEXADECIMAL.
 
 ### OBS.: informar o TYPE é importante pois muda o comportamento, validação, teclado no celular e acessibilidade. Por exemplo, no celular, informar TYPE como EMAIL já faz o teclado abrir com @, para facilitar.
 
@@ -343,6 +347,44 @@ As TAGs que fazem parte do visual do site, ou seja, tudo que aparece na tela do 
                         value="10"
                                 `--->> inicia com o valor 10.
     OBS.: o "placeholder" tem uma finalidade parecida, mas ao clicar e começar a digitar o texto some, já no "value" o valor inicia lá e só será mudado se for apagado.
+
+## MANIPULADORES DE EVENTOS
+        `--->> é uma ocorrência ou ação que acontece durante a interação com a página ou com um elemento, ligado ao JavaScript. Ou seja, quando o usuário interage com a página e acionado alguma ação do JavaScript.
+
+### on
+        `--->>> chamada de execução atravéz de uma ação esperada. O que será chamado estará especificado entre " ", como por exemplo uma função.
+
+### onblur
+
+### onclick=" "
+        `--->>> chamada em caso de click no local indicado.
+                Exp.:
+                    <img onclick="funcaoAcenderLuz()">
+
+### onchange=" "
+        `--->> define o que acontece quando o usuário altera o valor de um componente, permitindo detectar quando o usuário confirma que fez uma escolha ou modificou alguma informação. Ou seja, se o usuário alterar e confirmar a alteração do valor, o "onChange" é acionado.
+
+### onfocus
+
+### oninput=" "
+        `--->> evento JavaScript que é executado sempre que o valor de um campo é alterado pelo usuário. Assim como o "onChange", porém não precisa de confirmação, apenas de alteração do valor. Ou seja, mesmo que o usuário apenas altere o valor, o "oninput" é acionado.
+                    Exp.:
+                        <input type="color" value="#ff0000" oninput="console.log(this.value)">
+                                        `--->> ao alterar o valor da cor, o JavaScript vai chamar o "Console.log".
+
+### onkeydown
+
+### onkeyup
+
+### onmousemove=" "
+        `--->>> chamada em caso de movimentação do mouse sobre o local indicado.
+                Exp.:
+                    <img onmousemove="funcaoAcenderLuz()">
+
+### onmouseout=" "
+        `--->>> geralmente utilizado em conjunto com o "onmousemove", atribui outra ação caso o mouse seja retirado de cima do local indicado.
+                Exp.:
+                    <img onmouseout="funcaoApagarLuz()">
 
 ## -------------------------------------------- TAGS DE FORMULÁRIOS --------------------------------------------
 Essas TAGs criam áreas onde o usuário pode inserir informações, selecionar opções e enviar dados para um sistema.
@@ -1717,21 +1759,6 @@ Essas TAGs deixam o html mais semântico, ou seja, mais organizado.
         `--->>> faz alterações no src do elemento, como trocar a imagem dando a ela um novo endereço de imagem, que será especificado entre " ".
                 Exp.:
                     document.getElementById("luz").src="imagem/foto2.jpg";
-
-## on
-        `--->>> chamada de execução atravéz de uma ação esperada. O que será chamado estará especificado entre " ", como por exemplo uma função.
-### onclick=" "
-        `--->>> chamada em caso de click no local indicado.
-                Exp.:
-                    <img onclick="funcaoAcenderLuz()">
-### onmousemove=" "
-        `--->>> chamada em caso de movimentação do mouse sobre o local indicado.
-                Exp.:
-                    <img onmousemove="funcaoAcenderLuz()">
-### onmouseout=" "
-        `--->>> geralmente utilizado em conjunto com o "onmousemove", atribui outra ação caso o mouse seja retirado de cima do local indicado.
-                Exp.:
-                    <img onmouseout="funcaoApagarLuz()">
 
 ## FUNÇÕES PRÉ-DEFINIDAS
 ### Date()
